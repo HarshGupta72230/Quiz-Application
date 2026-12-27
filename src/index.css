@@ -1,0 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Lobster Two", sans-serif;
+}
+html,body{
+  width: 100%;
+  height: 100%;
+  
+}
+
+.main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100vh;
+  /* background-color: rgb(7, 7, 7); */
+  background-color: aliceblue;
+    font-family: "Open Sans", sans-serif;
+    gap: 2rem;
+
+
+}
+
+
+.paper{
+  /* display: grid; */
+  width: calc(100%/3);
+  height: 85%;
+  
+  /* max-width: 1000px; */
+  /* background-color: rgb(173, 173, 174); */
+  background-color: white;
+  gap: 50px;
+    padding: 50px 20px;
+    border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+
+.head{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.head h1{
+  font-size: 4rem;
+}
+.head h2{
+color: black;
+
+}
+.head span{
+  color: blue;
+}
+
+
+.info{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+
+}
+
+.duration{
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.4rem;
+}
+
+.progress{
+  display: flex;
+  width: 100%;
+  height: 8px;
+  background-color: rgba(188, 190, 192, 0.844);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.progress-fill{
+  width: calc(100%/4);
+  background-color: orangered;
+  
+  
+}
+.question{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+}
+
+.question p{
+  font-size: 1.4rem;
+}
+.buttons{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  
+  
+}
+
+button{
+  height: 50px;
+ display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  border-radius: 15px;
+  /* border: none; */
+  border: 1px solid  red;
+  background-color: aliceblue;
+  font-size: 1rem;
+   transition:background-color 1.3s ;
+}
+/* button:hover{
+ background-color: pink;
+
+} */
+.pre-next{
+  width: 100%;
+  height: 30px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+}
+.pre-btn{
+  background-color: orangered;
+     color: white;
+  height: 10px;
+  width: 48%;
+  display:flex ;
+  align-items: center;
+  justify-content: center;
+}
+/* .pre-btn:hover{
+     background-color: orangered;
+     color: white;
+} */
+#next-btn{
+  width: 48%;
+  height: 10px;
+  display:flex ;
+  align-items: center;
+    background-color: orangered;
+    justify-content: center;
+     color: white;
+  
+}
+#next-btn:disabled{
+  background-color: rgb(80, 76, 76);
+  color: white;
+   cursor: pointer;
+}
+
+
+
+.buttons button.correct{
+  background-color: rgb(75, 197, 75);
+  border: 1px solid rgb(75, 197, 75);
+  color: white;
+}
+
+.buttons button.Wrong{
+  background-color: rgb(234, 39, 39);
+   border: 1px solid rgb(234, 39, 39);
+   color: white;
+}
+
+
+button:disabled{
+  cursor: not-allowed;
+}
+
+
+.end-page{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: calc(100%/3);
+  height: 88%;
+  /* background-color: rgb(173, 173, 174); */
+  gap: 1rem;
+   border-radius: 10px;
+    background-color: white;
+     box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  
+}
+
+#quiz-end span {
+ color: blue;
+}
+
+#quiz-score span{
+  color: blue;
+}
+
+.play-again{
+  height: 8px;
+  display: flex;
+  align-items: center;
+   background-color: blue;
+   color: white;
+   border: none;
+}
